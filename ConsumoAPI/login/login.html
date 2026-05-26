@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="banner">
+    <h1>Login Loja fake</h1>
+    </div>
+    <div>
+    <fieldset>
+        <legend>Preencha suas informações</legend>
+
+        <label  for="firstname">Nome:</label>
+        <input id="nome" type="text" name="firstname">
+
+        <label  for="lastname">Sobrenome:</label>
+        <input  id="sobrenome" type="text" name="lastname">
+
+        <label for="email">Email:</label>
+        <input id="email" type="email" name="email">
+
+        <label  type ="password">Senha:</label>
+        <input  id="senha" type="password" name="password">
+        
+        <button class="btn" onclick="loja()">LOGAR</button>
+        <p id="msg"></p>
+    </fieldset>
+</div>
+
+    <script src="login.js"></script>
+</body>
+</html>
